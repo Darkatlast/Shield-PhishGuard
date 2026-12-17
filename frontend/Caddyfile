@@ -1,0 +1,12 @@
+:80 {
+	# /api = admin API (JWT login). /t and /learn = employee-facing tracking and training pages.
+	@backend path /api/* /t/* /learn/*
+	handle @backend {
+		reverse_proxy api:8000
+	}
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+}
