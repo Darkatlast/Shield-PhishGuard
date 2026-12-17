@@ -2,7 +2,11 @@
 
 Phishing simulation and awareness-training platform for **authorised internal testing only**. Security teams build campaigns from fake email templates, send them to staff, track opens/clicks/submissions, enrol anyone who falls for one into a training module, and monitor per-user risk scores.
 
-> **Legal notice.** Only run simulations against your own organisation with written authorisation from management. Use it on third parties is illegal.
+> **Legal notice.** Only run simulations against your own organisation with written authorisation from management. Using it on third parties without authorisation is illegal.
+
+![Dashboard: campaign rates and per-user risk scores](docs/dashboard.png)
+
+*The dashboard, populated with fictional demo employees.*
 
 ## Features
 - **Campaign builder:** template + target group + optional training module; launch is a separate, confirmed step.
